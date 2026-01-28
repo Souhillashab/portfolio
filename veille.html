@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Veille technologique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+
+      <span class="brand-name">
+        <span>Lashab Souhil</span>
+        <small>BTS SIO / SISR</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="profil.html">Profil</a>
+      <a href="competences.html">Compétences</a>
+      <a href="experiences-projets.html">Expériences & Projets</a>
+      <a href="parcours.html">Parcours</a>
+      <a class="active" href="veille.html">Veille</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+  <div class="section-head">
+    <div>
+      <h2>Veille technologique</h2>
+      <p>
+        Thème : <strong>l’IA au service des cyberattaques</strong> — synthèse 2025/2026 (PDF + résumé).
+      </p>
+    </div>
+
+    <div class="veil-actions">
+      <a class="btn primary" href="veille.pdf" target="_blank" rel="noreferrer">
+        Ouvrir le PDF
+      </a>
+    
+    </div>
+  </div>
+
+  <div class="veil-layout">
+
+    <!-- COLONNE GAUCHE -->
+    <div class="veil-main">
+
+      <!-- Résumé (basé sur ton PDF) -->
+      <article class="card">
+        <h3>Résumé</h3>
+        <p>
+          Cette veille analyse comment l’intelligence artificielle est utilisée pour renforcer les attaques
+          (phishing automatisé, malwares adaptatifs, deepfakes), et les réponses possibles côté défense
+          (détection comportementale, MFA résistant au phishing, gouvernance et cadre légal). 
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="grid-3">
+          <div class="card mini-card">
+            <h4>Problématique</h4>
+            <p>
+              Comment l’essor de l’IA renforce-t-il les cyberattaques et quelles stratégies permettent de les contrer ?
+            </p>
+          </div>
+
+          <div class="card mini-card">
+            <h4>Points clés</h4>
+            <ul class="objectif-list">
+              <li>Phishing intelligent + copies de pages</li>
+              <li>Malwares polymorphes / adaptatifs</li>
+              <li>Deepfakes & fraude au président</li>
+            </ul>
+          </div>
+
+          <div class="card mini-card">
+            <h4>Défense</h4>
+            <ul class="objectif-list">
+              <li>Détection ML (Darktrace, CrowdStrike…)</li>
+              <li>MFA FIDO2 / passkeys</li>
+              <li>Charte IA + NIS2 / AI Act</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sommaire cliquable -->
+      <article class="card">
+        <h3>Sommaire</h3>
+        <article class="card">
+  <h3></h3>
+
+  <ol class="veil-sommaire">
+    <li>
+      <strong>Introduction</strong>
+      <span>— contexte et choix du sujet</span>
+    </li>
+
+    <li>
+      <strong>Problématique</strong>
+      <span>— question de veille + enjeux</span>
+    </li>
+
+    <li>
+      <strong>Usages offensifs de l’IA</strong>
+      <span>— phishing, deepfakes, malwares, automatisation</span>
+      <ul>
+        <li>Phishing / spear-phishing assisté par IA</li>
+        <li>Deepfakes & usurpation d’identité</li>
+        <li>Malwares adaptatifs / contournement</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Réponses défensives</strong>
+      <span>— détection, prévention, bonnes pratiques</span>
+      <ul>
+        <li>Détection comportementale / IA défensive</li>
+        <li>Authentification renforcée (MFA, passkeys)</li>
+        <li>Sensibilisation & procédures</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Cadre légal et éthique</strong>
+      <span>— réglementation, limites, responsabilité</span>
+    </li>
+
+    <li>
+      <strong>Méthodologie de veille</strong>
+      <span>— outils, sources, fréquence, tri</span>
+      <ul>
+        <li>Sources institutionnelles (CERT-FR, ANSSI…)</li>
+        <li>Outils (Feedly, Google Alertes, Flipboard…)</li>
+        <li>Organisation (collecte → tri → synthèse)</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Conclusion</strong>
+      <span>— synthèse + pistes d’amélioration</span>
+    </li>
+
+    <li>
+      <strong>Sources</strong>
+      <span>— bibliographie / liens</span>
+    </li>
+  </ol>
+</article>
+
+
+      </article>
+
+      <!-- Synthèse structurée (façon “fiche”) -->
+      <article id="contexte" class="card article">
+        <div class="topline">
+          <span class="badge">2025</span>
+          <span class="badge ok">Synthèse</span>
+        </div>
+        <h3>Contexte & tendances</h3>
+        <p>
+          En 2025, l’IA est utilisée pour rendre les attaques plus rapides et crédibles (phishing, deepfakes, faux installateurs).
+          Des modèles frauduleux circulent sur le dark web (ex : “FraudGPT”, “WormGPT”).
+        </p>
+      </article>
+
+      <article id="offensif" class="card article">
+        <div class="topline">
+          <span class="badge">Menaces</span>
+          <span class="badge warn">Offensif</span>
+        </div>
+        <h3>Usages offensifs</h3>
+        <ul class="objectif-list">
+          <li>Phishing automatisé (emails réalistes, multilingues, copies de pages)</li>
+          <li>Malwares adaptatifs/polymorphes (contournement AV)</li>
+          <li>Deepfakes (fraude au président, manipulation sociale)</li>
+        </ul>
+      </article>
+
+      <article id="defensif" class="card article">
+        <div class="topline">
+          <span class="badge">Défense</span>
+          <span class="badge ok">IA défensive</span>
+        </div>
+        <h3>Réponses défensives</h3>
+        <ul class="objectif-list">
+          <li>Détection comportementale (ML, corrélation de signaux faibles)</li>
+          <li>MFA résistant au phishing : FIDO2 / passkeys</li>
+          <li>Gouvernance : inventaire IA, sensibilisation, règles internes</li>
+        </ul>
+      </article>
+
+      <article id="cas" class="card article">
+        <div class="topline">
+          <span class="badge">2025</span>
+          <span class="badge">Cas</span>
+        </div>
+        <h3>Études de cas</h3>
+        <ul class="objectif-list">
+          <li>Campagnes de spear-phishing assistées par IA (conflit Ukraine)</li>
+          <li>Clonage rapide de portails de connexion</li>
+          <li>Faux installateurs d’outils IA</li>
+        </ul>
+      </article>
+
+      <article id="reco" class="card article">
+        <div class="topline">
+          <span class="badge ok">Recommandations</span>
+        </div>
+        <h3>Bonnes pratiques</h3>
+        <ol class="veil-ol">
+          <li>Renforcer l’authentification (passkeys/FIDO2)</li>
+          <li>Encadrer l’usage de l’IA (charte, outils autorisés)</li>
+          <li>Détection comportementale + supervision humaine</li>
+          <li>Former aux deepfakes et aux faux interlocuteurs</li>
+          <li>Maintenir une veille active</li>
+        </ol>
+      </article>
+
+      <article id="methode" class="card article">
+        <div class="topline">
+          <span class="badge">Méthode</span>
+          <span class="badge">Outils</span>
+        </div>
+        <h3>Méthodologie de veille</h3>
+        <div class="grid-3">
+          <div class="card mini-card">
+            <h4>Feedly</h4>
+            <p>Centralisation RSS + tri par mots-clés + sauvegarde “À analyser”.</p>
+          </div>
+          <div class="card mini-card">
+            <h4>Google Alertes</h4>
+            <p>Alertes quotidiennes + filtrage manuel des sources.</p>
+          </div>
+          <div class="card mini-card">
+            <h4>Flipboard</h4>
+            <p>Magazine visuel par thèmes (offensif/défense/cadre légal).</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="conclusion" class="card article">
+        <div class="topline">
+          <span class="badge">Conclusion</span>
+        </div>
+        <h3>Conclusion</h3>
+        <p>
+          L’IA augmente la qualité et la crédibilité des attaques, mais renforce aussi la détection.
+          L’enjeu est d’équilibrer technologie, contrôle, éthique et formation via une veille continue.
+        </p>
+      </article>
+
+      <!-- Aperçu PDF intégré -->
+      <article class="card">
+        <h3>Aperçu du PDF</h3>
+        <div class="pdf-wrap">
+          <iframe
+            src="veille.pdf"
+            title="Veille technologique — PDF"
+            loading="lazy">
+          </iframe>
+        </div>
+        <p class="muted" style="margin-top:10px;">
+
+        </p>
+      </article>
+
+    </div>
+
+    <!-- COLONNE DROITE -->
+    <aside class="veil-side">
+      <div class="card sticky">
+        <h3>Infos rapides</h3>
+        <div class="meta" style="margin-top:10px;">
+          <span class="badge">2025–2026</span>
+          <span class="badge">Cyber</span>
+          <span class="badge ok">IA</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <h4 style="margin:0 0 8px;">Ce que je surveille</h4>
+        <ul class="objectif-list">
+          <li>Phishing IA</li>
+          <li>Deepfakes</li>
+          <li>Malwares adaptatifs</li>
+          <li>AI Act / NIS2</li>
+        </ul>
+
+        <div class="divider"></div>
+
+        <a class="btn primary" href="veille.pdf" target="_blank" rel="noreferrer">
+          Ouvrir le PDF
+        </a>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+
+  <footer class="footer">
+    <div class="footer-row">
+      <span>© <span id="year"></span> Lashab Souhil — Veille</span>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/Souhillashab" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/souhil-lashab-1544b0338/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+    
+      <span class="brand-name">
+        <span>Lashab Souhil</span>
+        <small>BTS SIO / SISR</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="profil.html">Profil</a>
+      <a href="competences.html">Compétences</a>
+      <a href="experiences-projets.html">Expériences & Projets</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="veille.html">Veille</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Contact</h2>
+      </div>
+    </div>
+
+   <div class="grid-2">
+  <div class="card">
+    <h3>Me joindre</h3>
+
+    <p>
+      <strong>Email :</strong>
+      <a href="mailto:souhil.25@outlook.fr" class="link">
+        souhil.25@outlook.fr
+      </a>
+    </p>
+
+    <p>
+      <strong>LinkedIn :</strong>
+      <a href="https://www.linkedin.com/in/souhil-lashab-1544b0338/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="link">
+        profil linkedin
+      </a>
+    </p>
+
+    <p>
+      <strong>GitHub :</strong>
+      <a href="https://github.com/Souhillashab"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="link">
+        profil github
+      </a>
+    </p>
+  </div>
+</div>
+
+
+        <div class="meta">
+          <span class="badge">Réponse rapide</span>
+          <span class="badge ok">Ouvert aux opportunités</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <a class="btn primary" href="cv-souhillashab.pdf" target="_blank" rel="noreferrer">Télécharger mon CV</a>
+      </div>
+
+      <div class="card">
+        <h3>Formulaire</h3>
+
+        <form class="form" action="https://formsubmit.co/souhil.25@outlook.fr" method="post">
+          <input type="hidden" name="_subject" value="Nouveau message depuis ton portfolio">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+
+          <div class="field">
+            <label for="name">Nom / Société</label>
+            <input id="name" name="name" type="text" placeholder="Ex : Entreprise X" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="exemple@domaine.com" />
+          </div>
+
+          <div class="field">
+            <label for="subject">Sujet</label>
+            <input id="subject" name="subject" type="text" placeholder="Ex : Proposition d’alternance" />
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Écris ton message ici..."></textarea>
+          </div>
+
+          <button class="btn primary" type="submit">Envoyer</button>
+          <p style="margin-top:6px; font-size:12px;">
+            
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <span>© <span id="year"></span> Lashab Souhil — Contact</span>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="https://github.com/Souhillashab" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/souhil-lashab-1544b0338/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

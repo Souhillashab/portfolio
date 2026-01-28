@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Profil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+    
+      <span class="brand-name">
+        <span>Lashab Souhil</span>
+        <small>BTS SIO / SISR</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a class="active" href="profil.html">Profil</a>
+      <a href="competences.html">Compétences</a>
+      <a href="experiences-projets.html">Expériences & Projets</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="veille.html">Veille</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="section">
+
+  <!-- QUI SUIS-JE -->
+  <div class="profile-main">
+    <div class="profile-header">
+      <h2>Qui suis-je ?</h2>
+    </div>
+
+    <p>
+      Je m’appelle Souhil Lashab, j’ai 20 ans. Après une première année en BUT GEA, je me suis réorienté vers un BTS Services Informatiques aux Organisations, option SISR, afin de me spécialiser dans l’administration des systèmes et réseaux, avec un intérêt particulier pour la cybersécurité. Curieux, motivé et en constante progression, je développe chaque jour de nouvelles compétences techniques pour construire un parcours solide dans le domaine de l’informatique.
+    </p>
+
+    <p>
+      Je recherche une école en licence professionnelle ainsi qu’une alternance dans les domaines de la cybersécurité et/ou de l’administration systèmes et réseaux, à partir de septembre 2026, sur Paris.
+    </p>
+  </div>
+
+  <!-- BLOCS DU BAS -->
+  <div class="profile-bottom">
+
+    <div class="profile-card">
+      <h3>Points forts</h3>
+      <ul>
+        <li>Autonomie</li>
+        <li>Curiosité</li>
+        <li>Esprit d'équipe</li>
+        <li>Créativité</li>
+        <li>Perseverance</li>
+        <li>Dynamisme</li>
+      </ul>
+    </div>
+
+    <div class="profile-card">
+      <h3>Centres d’intérêt</h3>
+      <ul>
+        <li>Informatique et nouvelle technologie</li>
+        <li>Cinéma / films (Stanley Kubrick, Francis Ford Coppola)</li>
+        <li>Théâtre (pratique depuis 9 ans)</li>
+        <li>Sports (Formule 1, Football, musculation)</li>
+        <li>Manga (Dragon ball, Berserk)</li>
+      </ul>
+    </div>
+
+  </div>
+
+</section>
+
+
+  <footer class="footer">
+    <div class="footer-row">
+      <span>© <span id="year"></span> Lashab Souhil — Profil</span>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/Souhillashab" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/souhil-lashab-1544b0338/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

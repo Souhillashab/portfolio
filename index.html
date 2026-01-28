@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Accueil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge" aria-hidden="true"></span>
+      <span class="brand-name">
+        <span>Lashab Souhil</span>
+        <small>BTS SIO / SISR </small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="active" href="index.html">Accueil</a>
+      <a href="profil.html">Profil</a>
+      <a href="competences.html">Compétences</a>
+      <a href="experiences-projets.html">Expériences & Projets</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="veille.html">Veille</a>
+      <a href="contact.html">Contacts</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-card">
+    
+        <h1 class="hero-title">
+          Bienvenue sur  <span>mon portfolio</span> !
+        </h1>
+        <p class="hero-sub">
+          Étudiant BTS SIO spécialisé en cybersécurité, passionné par la protection des systèmes informatiques et l'analyse de vulnérabilités. Mon objectif : devenir un expert en tests d'intrusion pour sécuriser les infrastructures d'entreprise
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="profil.html">Découvrir mon profil</a>
+          <a class="btn primary" href="experiences-projets.html">Voir mon experience</a>
+          <a class="btn primary" href="contact.html">Me contacter</a>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>Objectif</h3>
+            <ul class="objectif-list">
+  <li>Valider le BTS</li>
+  <li>Niveau solide</li>
+  <li>Alternance 2026</li>
+  <li>Insertion professionnelle</li>
+</ul>
+
+            
+          </div>
+          <div class="card">
+            <h3>Focus</h3>
+            <ul class="objectif-list">
+  <li>Administration</li>
+  <li>systèmes</li>
+  <li>réseaux</li>
+  <li>Cybersécurité</li>
+</ul>
+
+          </div>
+          <div class="card">
+            <h3>Avenir</h3>
+<ul class="objectif-list">
+  <li>Licence pro cybersécurité</li>
+  <li>Master cybersécurité</li>
+  <li>Analyste SOC</li>
+  <li>RSSI</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+  <div class="profile-card">
+    <!-- Photo (placeholder) -->
+    <div class="profile-avatar-wrap">
+      <!-- Tu pourras remplacer src par ta photo -->
+      <img class="profile-avatar" src="photo-souhil.jpg" alt="Photo de Souhil Lashab"
+           onerror="this.style.display='none'; this.parentElement.classList.add('avatar-empty');" />
+      <span class="avatar-ring" aria-hidden="true"></span>
+    </div>
+
+    <h3 class="profile-name">Lashab Souhil</h3>
+    <p class="profile-role">Étudiant en BTS SIO SISR</p>
+
+    <!-- Tu m'as dit : pas besoin mail/github ici -->
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-number">2</div>
+        <div class="stat-label">Années d’études</div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Projets réalisés</div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+
+      <div class="stat">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Mois de stage</div>
+      </div>
+    </div>
+
+    <a class="btn btn-gradient" href="cv-souhillashab.pdf" target="_blank" rel="noreferrer">
+      Télécharger mon CV
+    </a>
+  </div>
+</aside>
+
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>© <span id="year"></span> Lashab Souhil — Portfolio</span>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/Souhillashab" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/souhil-lashab-1544b0338/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+  // Optionnel (juste l'année, pas de mise en page)
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
